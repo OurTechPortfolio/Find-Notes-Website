@@ -1,4 +1,4 @@
-# Find – Notes Management Platform
+# Find – Notes Management Platform 
 
 ## 1. Project Title
 
